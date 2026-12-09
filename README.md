@@ -9,6 +9,13 @@ npm install
 npm run dev
 ```
 
+Lokale Vorschau des Produktions-Builds:
+
+```bash
+npm run build
+npm run preview
+```
+
 ## Inhalte bearbeiten
 
 Alle Inhalte (Name, Über-mich-Texte, Skills, Projekte, Links) liegen zentral in
