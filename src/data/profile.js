@@ -1,11 +1,11 @@
 export const profile = {
   name: 'Pascal Negwer',
-  role: 'Webentwickler',
+  role: 'PHP-Entwickler & Software-Architekt',
   location: 'Deutschland',
   about: [
-    'Hi, ich bin Pascal und entwickle gerne Webanwendungen mit Vue.js.',
-    'Aktuell studiere ich Medieninformatik und sammle dabei praktische Erfahrung in verschiedenen Projekten – von Rezept-Apps bis zu Fitness- und Gesundheitsanwendungen.',
-    'Besonders interessieren mich moderne Frontend-Stacks mit Vue 3, Vite und Tailwind CSS.'
+    'Hi, ich bin Pascal und entwickle seit über 10 Jahren Software im E-Commerce – aktuell bei koempf24.de als PHP-Entwickler und Software-Architekt.',
+    'Durch KI arbeite ich heute hauptsächlich agentisch: KI-Agenten unterstützen mich bei Entwicklung, Architektur und Automatisierung.',
+    'Mein duales Studium der Onlinemedien an der DHBW Mosbach habe ich abgeschlossen. Daneben baue ich gerne Webanwendungen mit modernen Frontend-Stacks wie Vue 3, Vite und Tailwind CSS.'
   ],
   links: {
     github: 'https://github.com/PascalNegwer',
@@ -20,11 +20,11 @@ export const skillGroups = [
   },
   {
     title: 'Backend & Tools',
-    skills: ['REST APIs', 'Docker', 'Git', 'GitHub Actions']
+    skills: ['PHP', 'Software-Architektur', 'REST APIs', 'E-Commerce', 'Docker', 'Git', 'GitHub Actions']
   },
   {
     title: 'Sonstiges',
-    skills: ['Responsive Design', 'Deutsch', 'Englisch']
+    skills: ['Agentische KI-Entwicklung', 'Responsive Design', 'Deutsch', 'Englisch']
   }
 ]
 
