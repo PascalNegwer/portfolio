@@ -1,6 +1,6 @@
 # Portfolio
 
-Persönliche Vita-/Portfolio-Seite auf GitHub Pages – gebaut mit Vue 3, Vite und Tailwind CSS. Live unter: https://pascalnegwer.github.io/portfolio/
+Persönliche Vita-/Portfolio-Seite auf GitHub Pages – gebaut mit Vue 3, TypeScript, Vite und Tailwind CSS. Live unter: https://pascalnegwer.github.io/portfolio/
 
 ## Entwicklung
 
@@ -12,9 +12,10 @@ npm run dev
 ## Checks & Tests
 
 ```bash
-npm run lint    # ESLint
-npm run test    # Vitest (Unit-/Komponententests)
-npm run audit   # npm audit, schlägt bei high/critical fehl
+npm run lint       # ESLint (JS/TS/Vue)
+npm run typecheck  # vue-tsc --noEmit
+npm run test       # Vitest (Unit-/Komponententests)
+npm run audit      # npm audit, schlägt bei high/critical fehl
 npm run build
 ```
 

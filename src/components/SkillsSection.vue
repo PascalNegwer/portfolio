@@ -1,5 +1,10 @@
+<<<<<<< HEAD
 <script setup>
 import { locale, translations } from '../data/i18n'
+=======
+<script setup lang="ts">
+import { skillGroups } from '../data/profile'
+>>>>>>> 74d8b22 (Umstieg auf TypeScript)
 </script>
 
 <template>

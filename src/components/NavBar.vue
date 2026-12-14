@@ -1,4 +1,4 @@
-<script setup>
+<script setup lang="ts">
 import { ref } from 'vue'
 import { profile } from '../data/profile'
 import { locale, translations, toggleLang } from '../data/i18n'
