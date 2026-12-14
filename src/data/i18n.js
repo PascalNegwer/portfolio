@@ -90,7 +90,7 @@ export const translations = {
       {
         period: '2012',
         role: 'Abitur',
-        org: 'Allgemeine Hochschulreife',
+        org: 'HHG Calw',
         text: ''
       }
     ],
@@ -170,7 +170,7 @@ export const translations = {
       {
         period: '2012',
         role: 'Abitur',
-        org: 'General higher education entrance qualification',
+        org: 'HHG Calw',
         text: ''
       }
     ],
