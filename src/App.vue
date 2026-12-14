@@ -2,7 +2,7 @@
 import NavBar from './components/NavBar.vue'
 import HeroSection from './components/HeroSection.vue'
 import SkillsSection from './components/SkillsSection.vue'
-import ProjectsSection from './components/ProjectsSection.vue'
+import ExperienceSection from './components/ExperienceSection.vue'
 import FooterSection from './components/FooterSection.vue'
 </script>
 
@@ -11,7 +11,7 @@ import FooterSection from './components/FooterSection.vue'
   <main>
     <HeroSection />
     <SkillsSection />
-    <ProjectsSection />
+    <ExperienceSection />
   </main>
   <FooterSection />
 </template>
