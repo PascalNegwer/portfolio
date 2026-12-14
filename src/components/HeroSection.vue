@@ -10,9 +10,8 @@ import { locale, translations } from '../data/i18n'
     </div>
     <h1 class="text-4xl font-bold mb-2">{{ profile.name }}</h1>
     <p class="text-xl text-accent mb-6">{{ translations[locale.lang].hero.tagline }} · {{ profile.location }}</p>
-    <div class="mx-auto max-w-2xl space-y-3 text-muted">
-      <p>{{ translations[locale.lang].hero.line }}</p>
-      <p v-for="(paragraph, i) in translations[locale.lang].about.slice(1)" :key="i">{{ paragraph }}</p>
+    <div class="mx-auto max-w-2xl">
+      <p class="text-muted text-lg">{{ translations[locale.lang].hero.line }}</p>
     </div>
     <div class="mt-8 flex justify-center gap-4">
       <a

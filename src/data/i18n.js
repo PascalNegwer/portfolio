@@ -32,11 +32,6 @@ export const translations = {
       ctaLinkedIn: 'LinkedIn',
       ctaContact: 'Kontakt'
     },
-    about: [
-      'Hi, ich bin Pascal. Seit über 10 Jahren entwickle ich Software im E-Commerce — aktuell bei koempf24.de als PHP-Entwickler und Software-Architekt.',
-      'Durch KI arbeite ich heute hauptsächlich agentisch: KI-Agenten unterstützen mich bei Entwicklung, Architektur und Automatisierung.',
-      'Mein duales Studium der Onlinemedien an der DHBW Mosbach habe ich abgeschlossen. Daneben baue ich gerne Webanwendungen mit modernen Frontend-Stacks wie Vue 3, Vite und Tailwind CSS.'
-    ],
     skillsTitle: 'Kompetenzen',
     skillAreas: [
       {
@@ -63,16 +58,40 @@ export const translations = {
     experienceTitle: 'Erfahrung',
     experience: [
       {
-        period: '10+ Jahre',
+        period: 'seit Okt. 2018',
         role: 'PHP-Entwickler & Software-Architekt',
-        org: 'Kömpf Onlineshops (koempf24.de)',
-        text: 'Entwicklung und Architektur der Kömpf Onlineshops im E-Commerce — von der Programmierung bis zur agentischen KI-Entwicklung.'
+        org: 'Kömpf Onlineshop GmbH (koempf24.de)',
+        text: 'Entwicklung und Architektur der Kömpf Onlineshops im E-Commerce — heute vor allem agentische KI-Entwicklung.'
       },
       {
-        period: 'Abgeschlossen',
-        role: 'Duales Studium Onlinemedien',
-        org: 'DHBW Mosbach',
-        text: 'Studium der Onlinemedien mit Praxisphasen in der Software-Entwicklung.'
+        period: 'Okt. 2015 – Sep. 2018',
+        role: 'Dualer Student Onlinemedien',
+        org: 'Kömpf Onlineshop GmbH · DHBW Mosbach',
+        text: 'Duales Studium der Onlinemedien mit Praxisphasen in der Software-Entwicklung.'
+      },
+      {
+        period: 'Sep. 2015',
+        role: 'Praktikum PHP-Entwickler',
+        org: 'Kömpf Onlineshop GmbH',
+        text: 'Einmonatiges Praktikum im E-Commerce-Umfeld.'
+      },
+      {
+        period: 'Feb. 2015 – Aug. 2015',
+        role: 'Koch (Entremetier)',
+        org: 'RIVA – Das Hotel am Bodensee, Konstanz',
+        text: 'Küchenstation im Hotelrestaurant am Bodensee.'
+      },
+      {
+        period: 'Aug. 2012 – Jan. 2015',
+        role: 'Ausbildung zum Koch',
+        org: 'Hotel Kloster Hirsau',
+        text: 'Zweieinhalbjährige Ausbildung in der Hotelküche.'
+      },
+      {
+        period: '2012',
+        role: 'Abitur',
+        org: 'Allgemeine Hochschulreife',
+        text: ''
       }
     ],
     contactTitle: 'Kontakt',
@@ -93,11 +112,6 @@ export const translations = {
       ctaLinkedIn: 'LinkedIn',
       ctaContact: 'Contact'
     },
-    about: [
-      'Hi, I\'m Pascal. For over 10 years I\'ve been building software in e-commerce — currently at koempf24.de as a PHP developer and software architect.',
-      'With AI, I now work primarily agentically: AI agents support me in development, architecture and automation.',
-      'I completed my dual studies in Online Media at DHBW Mosbach. Alongside that, I enjoy building web apps with modern frontend stacks like Vue 3, Vite and Tailwind CSS.'
-    ],
     skillsTitle: 'Skills',
     skillAreas: [
       {
@@ -124,16 +138,40 @@ export const translations = {
     experienceTitle: 'Experience',
     experience: [
       {
-        period: '10+ years',
+        period: 'since Oct 2018',
         role: 'PHP Developer & Software Architect',
-        org: 'Kömpf Online Shops (koempf24.de)',
-        text: 'Development and architecture of the Kömpf online shops in e-commerce — from programming to agentic AI development.'
+        org: 'Kömpf Onlineshop GmbH (koempf24.de)',
+        text: 'Development and architecture of the Kömpf online shops in e-commerce — nowadays focused on agentic AI development.'
       },
       {
-        period: 'Completed',
-        role: 'Dual Studies in Online Media',
-        org: 'DHBW Mosbach',
-        text: 'Studied Online Media with practical phases in software development.'
+        period: 'Oct 2015 – Sep 2018',
+        role: 'Dual Student Online Media',
+        org: 'Kömpf Onlineshop GmbH · DHBW Mosbach',
+        text: 'Dual studies in Online Media with practical phases in software development.'
+      },
+      {
+        period: 'Sep 2015',
+        role: 'Internship PHP Developer',
+        org: 'Kömpf Onlineshop GmbH',
+        text: 'One-month internship in the e-commerce environment.'
+      },
+      {
+        period: 'Feb 2015 – Aug 2015',
+        role: 'Chef de Partie (Entremetier)',
+        org: 'RIVA – Das Hotel am Bodensee, Konstanz',
+        text: 'Kitchen station in the hotel restaurant on Lake Constance.'
+      },
+      {
+        period: 'Aug 2012 – Jan 2015',
+        role: 'Apprenticeship as Chef',
+        org: 'Hotel Kloster Hirsau',
+        text: 'Two-and-a-half-year apprenticeship in a hotel kitchen.'
+      },
+      {
+        period: '2012',
+        role: 'Abitur',
+        org: 'General higher education entrance qualification',
+        text: ''
       }
     ],
     contactTitle: 'Contact',
