@@ -9,6 +9,19 @@ npm install
 npm run dev
 ```
 
+## Checks & Tests
+
+```bash
+npm run lint    # ESLint
+npm run test    # Vitest (Unit-/Komponententests)
+npm run audit   # npm audit, schlägt bei high/critical fehl
+npm run build
+```
+
+In CI laufen zusätzlich Dependency-Reviews für PRs (OSV-Scan neuer Dependencies) und
+`npm ci` mit `ignore-scripts` (siehe `.npmrc`), damit keine Postinstall-Skripte
+ungeprüft ausgeführt werden.
+
 Lokale Vorschau des Produktions-Builds:
 
 ```bash
@@ -19,7 +32,7 @@ npm run preview
 ## Inhalte bearbeiten
 
 Alle Inhalte (Name, Über-mich-Texte, Skills, Projekte, Links) liegen zentral in
-[`src/data/profile.js`](src/data/profile.js) und können dort angepasst werden.
+[`src/data/profile.ts`](src/data/profile.ts) und können dort angepasst werden.
 
 ## Deployment
 
@@ -28,6 +41,6 @@ GitHub Pages veröffentlicht (siehe `.github/workflows/deploy.yml`).
 
 Aktivierung in den Repository-Einstellungen unter **Settings → Pages → Source: GitHub Actions**.
 
-Das URL-Präfix wird in `vite.config.js` über `base` gesteuert (Standard: `/portfolio/`).
+Das URL-Präfix wird in `vite.config.ts` über `base` gesteuert (Standard: `/portfolio/`).
 Falls das Repository einen anderen Namen hat, `GITHUB_PAGES_BASE` im Workflow setzen
-oder den Fallback in `vite.config.js` anpassen.
+oder den Fallback in `vite.config.ts` anpassen.
