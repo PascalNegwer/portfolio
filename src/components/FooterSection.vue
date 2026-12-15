@@ -6,30 +6,30 @@ import { locale, translations } from '../data/i18n'
 <template>
   <footer
     id="contact"
-    class="bg-footer mt-16"
+    class="border-t border-[var(--card-border)] py-12"
   >
-    <div class="container py-10 text-center">
-      <h2 class="text-2xl font-bold mb-4">
+    <div class="container text-center">
+      <h2 class="reveal mb-2 text-2xl font-bold">
         {{ translations[locale.lang].contactTitle }}
       </h2>
-      <p class="text-muted mb-6">
+      <p class="reveal mb-6 text-muted">
         {{ translations[locale.lang].contactText }}
       </p>
-      <div class="flex justify-center space-x-6">
+      <div class="reveal mb-6 flex justify-center gap-8">
         <a
           :href="profile.links.github"
           target="_blank"
           rel="noopener noreferrer"
-          class="hover:text-accent transition-colors"
+          class="text-muted transition-colors hover:text-accent"
         >GitHub</a>
         <a
           :href="profile.links.linkedin"
           target="_blank"
           rel="noopener noreferrer"
-          class="hover:text-accent transition-colors"
+          class="text-muted transition-colors hover:text-accent"
         >LinkedIn</a>
       </div>
-      <p class="text-muted text-sm mt-6">
+      <p class="text-sm text-muted">
         {{ translations[locale.lang].footer.replace('{year}', String(new Date().getFullYear())) }}
       </p>
     </div>
