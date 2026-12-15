@@ -5,7 +5,10 @@ import { locale, translations } from '../data/i18n'
 </script>
 
 <template>
-  <section id="skills" class="container py-16">
+  <section
+    id="skills"
+    class="container py-16"
+  >
     <h2 class="text-3xl font-bold text-center mb-10 border-b border-accent pb-2 inline-block left-1/2 relative -translate-x-1/2">
       {{ translations[locale.lang].skillsTitle }}
     </h2>
@@ -15,8 +18,12 @@ import { locale, translations } from '../data/i18n'
         :key="area.title"
         class="rounded-md border-l-4 border-accent bg-darker p-5 shadow-md"
       >
-        <h3 class="text-xl font-semibold mb-2 text-accent">{{ area.title }}</h3>
-        <p class="text-muted mb-4">{{ area.blurb }}</p>
+        <h3 class="text-xl font-semibold mb-2 text-accent">
+          {{ area.title }}
+        </h3>
+        <p class="text-muted mb-4">
+          {{ area.blurb }}
+        </p>
         <div class="flex flex-wrap gap-2">
           <span
             v-for="tag in area.tags"
