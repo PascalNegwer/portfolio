@@ -1,17 +1,26 @@
-<script setup>
+<script setup lang="ts">
 import { profile } from '../data/profile'
 import { locale, translations } from '../data/i18n'
 </script>
 
 <template>
-  <section id="about" class="container pt-28 pb-16 text-center">
+  <section
+    id="about"
+    class="container pt-28 pb-16 text-center"
+  >
     <div class="mx-auto mb-6 flex h-28 w-28 items-center justify-center rounded-full bg-darker border-2 border-accent text-4xl font-bold text-accent">
       {{ profile.name.split(' ').map(p => p[0]).join('') }}
     </div>
-    <h1 class="text-4xl font-bold mb-2">{{ profile.name }}</h1>
-    <p class="text-xl text-accent mb-6">{{ translations[locale.lang].hero.tagline }} · {{ profile.location }}</p>
+    <h1 class="text-4xl font-bold mb-2">
+      {{ profile.name }}
+    </h1>
+    <p class="text-xl text-accent mb-6">
+      {{ translations[locale.lang].hero.tagline }} · {{ profile.location }}
+    </p>
     <div class="mx-auto max-w-2xl">
-      <p class="text-muted text-lg">{{ translations[locale.lang].hero.line }}</p>
+      <p class="text-muted text-lg">
+        {{ translations[locale.lang].hero.line }}
+      </p>
     </div>
     <div class="mt-8 flex justify-center gap-4">
       <a

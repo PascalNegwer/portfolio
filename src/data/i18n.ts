@@ -1,7 +1,47 @@
 import { reactive, watch } from 'vue'
 
+export type Lang = 'de' | 'en'
+
+export interface NavItem {
+  id: string
+  label: string
+}
+
+export interface HeroContent {
+  tagline: string
+  line: string
+  ctaGithub: string
+  ctaLinkedIn: string
+  ctaContact: string
+}
+
+export interface SkillArea {
+  title: string
+  blurb: string
+  tags: string[]
+}
+
+export interface ExperienceItem {
+  period: string
+  role: string
+  org: string
+  text: string
+}
+
+export interface Translation {
+  nav: NavItem[]
+  hero: HeroContent
+  skillsTitle: string
+  skillAreas: SkillArea[]
+  experienceTitle: string
+  experience: ExperienceItem[]
+  contactTitle: string
+  contactText: string
+  footer: string
+}
+
 export const locale = reactive({
-  lang: localStorage.getItem('portfolio-lang') || 'de'
+  lang: (localStorage.getItem('portfolio-lang') || 'de') as Lang
 })
 
 watch(
@@ -13,11 +53,11 @@ watch(
   { immediate: true }
 )
 
-export function toggleLang() {
+export function toggleLang(): void {
   locale.lang = locale.lang === 'de' ? 'en' : 'de'
 }
 
-export const translations = {
+export const translations: Record<Lang, Translation> = {
   de: {
     nav: [
       { id: 'about', label: 'Über mich' },
