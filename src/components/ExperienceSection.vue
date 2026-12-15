@@ -1,4 +1,4 @@
-<script setup>
+<script setup lang="ts">
 import { locale, translations } from '../data/i18n'
 </script>
 
