@@ -1,35 +1,36 @@
 <script setup lang="ts">
-
 import { locale, translations } from '../data/i18n'
-
 </script>
 
 <template>
   <section
     id="skills"
-    class="container py-16"
+    class="container py-20"
   >
-    <h2 class="text-3xl font-bold text-center mb-10 border-b border-accent pb-2 inline-block left-1/2 relative -translate-x-1/2">
+    <h2 class="reveal mb-2 text-4xl font-bold">
       {{ translations[locale.lang].skillsTitle }}
     </h2>
-    <div class="grid gap-6 md:grid-cols-2 max-w-5xl mx-auto">
+    <p class="reveal mb-12 text-muted">
+      {{ translations[locale.lang].skillsSubtitle }}
+    </p>
+    <div class="grid gap-5 md:grid-cols-3">
       <div
-        v-for="area in translations[locale.lang].skillAreas"
+        v-for="(area, i) in translations[locale.lang].skillAreas"
         :key="area.title"
-        class="rounded-md border-l-4 border-accent bg-darker p-5 shadow-md"
+        class="card reveal p-6"
+        :class="{ 'card-highlight md:col-span-2': i === 3 }"
       >
-        <h3 class="text-xl font-semibold mb-2 text-accent">
+        <h3 class="mb-2 text-lg font-semibold text-accent">
           {{ area.title }}
         </h3>
-        <p class="text-muted mb-4">
+        <p class="mb-4 text-sm leading-relaxed text-muted">
           {{ area.blurb }}
         </p>
         <div class="flex flex-wrap gap-2">
           <span
             v-for="tag in area.tags"
             :key="tag"
-            class="rounded-full px-3 py-1 text-sm"
-            style="background-color: rgba(124, 185, 232, 0.15); color: var(--text-light);"
+            class="tag"
           >{{ tag }}</span>
         </div>
       </div>

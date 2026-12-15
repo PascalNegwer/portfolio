@@ -8,11 +8,18 @@ export interface NavItem {
 }
 
 export interface HeroContent {
+  badge: string
   tagline: string
   line: string
   ctaGithub: string
   ctaLinkedIn: string
   ctaContact: string
+  terminal: {
+    introCmd: string
+    runCmd: string
+    rows: { key: string; value: string }[]
+    steps: { label: string; done: string }[]
+  }
 }
 
 export interface SkillArea {
@@ -32,8 +39,10 @@ export interface Translation {
   nav: NavItem[]
   hero: HeroContent
   skillsTitle: string
+  skillsSubtitle: string
   skillAreas: SkillArea[]
   experienceTitle: string
+  experienceSubtitle: string
   experience: ExperienceItem[]
   contactTitle: string
   contactText: string
@@ -66,13 +75,31 @@ export const translations: Record<Lang, Translation> = {
       { id: 'contact', label: 'Kontakt' }
     ],
     hero: {
+      badge: '● Verfügbar für spannende Projekte',
       tagline: 'PHP-Entwickler & Software-Architekt',
       line: 'Über 10 Jahre Software-Entwicklung im E-Commerce bei den Kömpf Onlineshops (koempf24.de) — heute vor allem agentische KI-Entwicklung.',
-      ctaGithub: 'GitHub',
+      ctaGithub: 'GitHub →',
       ctaLinkedIn: 'LinkedIn',
-      ctaContact: 'Kontakt'
+      ctaContact: 'Kontakt',
+      terminal: {
+        introCmd: 'pascal --introduce',
+        runCmd: 'agent run --task "build portfolio"',
+        rows: [
+          { key: 'role', value: 'Software Architect' },
+          { key: 'stack', value: 'PHP · Go · Docker · K8s' },
+          { key: 'focus', value: 'Agentic AI Development' },
+          { key: 'current', value: 'Multi-Agent Workflows' },
+          { key: 'experience', value: '10+ years E-Commerce' }
+        ],
+        steps: [
+          { label: 'Planning', done: 'done' },
+          { label: 'Designing', done: 'done' },
+          { label: 'Shipping', done: 'live ✓' }
+        ]
+      }
     },
     skillsTitle: 'Kompetenzen',
+    skillsSubtitle: 'Vier Bereiche, in denen ich arbeite — von Architektur bis KI.',
     skillAreas: [
       {
         title: 'Softwarearchitektur',
@@ -96,6 +123,7 @@ export const translations: Record<Lang, Translation> = {
       }
     ],
     experienceTitle: 'Erfahrung',
+    experienceSubtitle: 'Von der Ausbildung zum Software-Architekten.',
     experience: [
       {
         period: 'seit Okt. 2018',
@@ -146,13 +174,31 @@ export const translations: Record<Lang, Translation> = {
       { id: 'contact', label: 'Contact' }
     ],
     hero: {
+      badge: '● Available for exciting projects',
       tagline: 'PHP Developer & Software Architect',
       line: '10+ years of software development in e-commerce at the Kömpf online shops (koempf24.de) — nowadays focused on agentic AI development.',
-      ctaGithub: 'GitHub',
+      ctaGithub: 'GitHub →',
       ctaLinkedIn: 'LinkedIn',
-      ctaContact: 'Contact'
+      ctaContact: 'Contact',
+      terminal: {
+        introCmd: 'pascal --introduce',
+        runCmd: 'agent run --task "build portfolio"',
+        rows: [
+          { key: 'role', value: 'Software Architect' },
+          { key: 'stack', value: 'PHP · Go · Docker · K8s' },
+          { key: 'focus', value: 'Agentic AI Development' },
+          { key: 'current', value: 'Multi-Agent Workflows' },
+          { key: 'experience', value: '10+ years E-Commerce' }
+        ],
+        steps: [
+          { label: 'Planning', done: 'done' },
+          { label: 'Designing', done: 'done' },
+          { label: 'Shipping', done: 'live ✓' }
+        ]
+      }
     },
     skillsTitle: 'Skills',
+    skillsSubtitle: 'Four areas I work in — from architecture to AI.',
     skillAreas: [
       {
         title: 'Software Architecture',
@@ -176,6 +222,7 @@ export const translations: Record<Lang, Translation> = {
       }
     ],
     experienceTitle: 'Experience',
+    experienceSubtitle: 'From apprenticeship to software architect.',
     experience: [
       {
         period: 'since Oct 2018',
