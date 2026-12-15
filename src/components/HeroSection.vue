@@ -13,9 +13,6 @@ const tilted = ref(true)
   >
     <div class="grid w-full items-center gap-12 lg:grid-cols-[1.2fr_0.8fr]">
       <div class="reveal visible">
-        <div class="mb-6 inline-block rounded-full border border-accent bg-[rgba(139,92,246,0.1)] px-4 py-1.5 text-sm text-accent">
-          {{ translations[locale.lang].hero.badge }}
-        </div>
         <h1 class="mb-2 text-5xl font-extrabold leading-tight sm:text-6xl lg:text-7xl">
           {{ profile.name.split(' ')[0] }}<br>
           <span class="gradient-text">{{ profile.name.split(' ')[1] }}</span>

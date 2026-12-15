@@ -8,7 +8,6 @@ export interface NavItem {
 }
 
 export interface HeroContent {
-  badge: string
   tagline: string
   line: string
   ctaGithub: string
@@ -75,7 +74,6 @@ export const translations: Record<Lang, Translation> = {
       { id: 'contact', label: 'Kontakt' }
     ],
     hero: {
-      badge: '● Verfügbar für spannende Projekte',
       tagline: 'PHP-Entwickler & Software-Architekt',
       line: 'Über 10 Jahre Software-Entwicklung im E-Commerce bei den Kömpf Onlineshops (koempf24.de) — heute vor allem agentische KI-Entwicklung.',
       ctaGithub: 'GitHub →',
@@ -174,7 +172,6 @@ export const translations: Record<Lang, Translation> = {
       { id: 'contact', label: 'Contact' }
     ],
     hero: {
-      badge: '● Available for exciting projects',
       tagline: 'PHP Developer & Software Architect',
       line: '10+ years of software development in e-commerce at the Kömpf online shops (koempf24.de) — nowadays focused on agentic AI development.',
       ctaGithub: 'GitHub →',
