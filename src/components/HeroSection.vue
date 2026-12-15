@@ -1,5 +1,6 @@
 <script setup>
 import { profile } from '../data/profile'
+import { locale, translations } from '../data/i18n'
 </script>
 
 <template>
@@ -8,9 +9,27 @@ import { profile } from '../data/profile'
       {{ profile.name.split(' ').map(p => p[0]).join('') }}
     </div>
     <h1 class="text-4xl font-bold mb-2">{{ profile.name }}</h1>
-    <p class="text-xl text-accent mb-6">{{ profile.role }} · {{ profile.location }}</p>
-    <div class="mx-auto max-w-2xl space-y-3 text-muted">
-      <p v-for="(paragraph, i) in profile.about" :key="i">{{ paragraph }}</p>
+    <p class="text-xl text-accent mb-6">{{ translations[locale.lang].hero.tagline }} · {{ profile.location }}</p>
+    <div class="mx-auto max-w-2xl">
+      <p class="text-muted text-lg">{{ translations[locale.lang].hero.line }}</p>
+    </div>
+    <div class="mt-8 flex justify-center gap-4">
+      <a
+        :href="profile.links.github"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="rounded-md bg-accent px-5 py-2 font-semibold text-bg-darker hover:opacity-90 transition-opacity"
+      >{{ translations[locale.lang].hero.ctaGithub }}</a>
+      <a
+        :href="profile.links.linkedin"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="rounded-md border border-accent px-5 py-2 font-semibold text-accent hover:bg-accent hover:text-bg-darker transition-colors"
+      >{{ translations[locale.lang].hero.ctaLinkedIn }}</a>
+      <a
+        href="#contact"
+        class="rounded-md border border-accent px-5 py-2 font-semibold text-accent hover:bg-accent hover:text-bg-darker transition-colors"
+      >{{ translations[locale.lang].hero.ctaContact }}</a>
     </div>
   </section>
 </template>
