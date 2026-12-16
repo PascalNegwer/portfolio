@@ -18,7 +18,7 @@ import { locale, translations } from '../data/i18n'
         v-for="(area, i) in translations[locale.lang].skillAreas"
         :key="area.title"
         class="card reveal p-6"
-        :class="{ 'card-highlight md:col-span-2': i === 3 }"
+        :class="{ 'card-highlight md:col-span-3': i === 3 }"
       >
         <h3 class="mb-2 text-lg font-semibold text-accent">
           {{ area.title }}
